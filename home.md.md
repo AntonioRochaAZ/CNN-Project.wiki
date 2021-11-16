@@ -1,1 +1,1 @@
-Check the [full documentation](https://antoniorochaaz.github.io/ImageNet/).
+[Check the full documentation here](https://antoniorochaaz.github.io/ImageNet/).
