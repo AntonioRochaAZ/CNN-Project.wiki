@@ -1,1 +1,1 @@
-Welcome to the ImageNet wiki!
+[Check the full documentation here.](https://antoniorochaaz.github.io/ImageNet/)
