@@ -1,1 +1,0 @@
-[Check the full documentation here.](https://antoniorochaaz.github.io/ImageNet/)
